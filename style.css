@@ -1,0 +1,64 @@
+body{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    background: black;
+}
+
+h1{
+    text-shadow: 2px 2px 10px white ;
+    color:rgba(10, 228, 57, 1);
+    font-style: italic;
+    text-align: center;
+
+}
+img{
+    height:auto;
+    max-width: 15%;
+    border-radius: 500px;
+    /* opacity: 0.8;  opacidad*/ 
+    display: block; 
+    margin-left: auto; 
+    margin-right: auto;
+    border: 5px solid red;
+    position: relative;
+}
+.texto{
+    color: rgba(81, 231, 21, 1);
+    text-align: center;
+}
+.container{ /*este contenedor principal es con el cual los hijos <div> se ajustaran para ser responsive*/
+    background: rgb(9, 228, 177);
+    display: flex;
+    /* flex-direction: column; deja los div en columna depende del diseño se puede utilizar o row-reverse/column-reverse sirve para invertir el orden de los hijos <div>*/ 
+    justify-content: space-evenly;
+    align-items: center;
+    height: 100vh;
+    
+}
+.boxcontainer{
+    background: yellow;
+
+}
+.uno{
+    background: white;
+    
+    border-radius: 15px;
+}
+.dos{
+    background: red;
+    border-radius: 15px;
+}
+
+.listaordenada{
+    color:red;
+    text-shadow: 2px 2px 5px red;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+p{
+    color:black
+}
